@@ -27,7 +27,7 @@ currently conducting independent research in ai infrastructure, autonomous agent
 
 ### ⌁ research
 
-*publications and security research coming soon.*
+- memory safety vulnerability in an open-source C library — CVE request pending, coordinated disclosure in progress.
 
 
 ### ⌁ open source
