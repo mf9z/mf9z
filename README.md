@@ -25,6 +25,11 @@ currently conducting independent research in ai infrastructure, autonomous agent
 - memory safety
 - sandboxing and isolated execution environments
 
+### ⌁ research
+
+*publications and security research coming soon.*
+
+
 ### ⌁ open source
 
 - [buggy](https://github.com/mf9z/buggy)
