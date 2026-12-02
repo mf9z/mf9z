@@ -1,3 +1,4 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=rohann&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ai%20engineering%20%E2%80%A2%20cybersecurity&descSize=16&descAlignY=58" width="100%" />
 
 <p align="center">
@@ -14,24 +15,27 @@
 
 ### ⌁ about
 
-i'm an ai engineer and cybersecurity researcher.
+i'm an independent developer and cybersecurity researcher.
 
-currently conducting independent research in ai infrastructure, autonomous agents, and software security.
+interested in software engineering, ai infrastructure, and low-level systems.
 
 ### ⌁ research interests
 
 - ai infrastructure and agentic systems
 - vulnerability research
 - memory safety
+- systems programming
 - sandboxing and isolated execution environments
+- prompt engineering and code quality
 
 ### ⌁ research
 
-- memory safety vulnerability in an open-source C library — CVE request pending, coordinated disclosure in progress.
+- [Open-SAE-J1939 PoC](https://github.com/mf9z/open-sae-j1939-swid-oob)
+  - out-of-bounds read/write in software identification (CWE-125, CWE-787).
 
+### ⌁ projects
 
-### ⌁ open source
-
+- [ARP](https://github.com/mf9z/ARP)
 - [buggy](https://github.com/mf9z/buggy)
 
 ### ⌁ stack
