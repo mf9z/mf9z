@@ -32,6 +32,7 @@ currently conducting independent research in ai infrastructure, autonomous agent
 
 - [buggy](https://github.com/mf9z/buggy)
 - [ARP](https://github.com/mf9z/ARP)
+- [VSLinux](https://github.com/mf9z/vslinux)
 
 ### ⌁ stack
 
